@@ -1,0 +1,662 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+    color: black ;
+    font-family: sans-serif;
+}
+/* headerrrrr */
+.navbar {
+    position: fixed;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 64px;
+    background: black;
+    width: 100%;
+    height: 80px;
+}
+
+.logo {
+   color:white;
+   font-size: 30px;
+   margin : auto;
+   margin-left: 14px ;
+   margin-right:20px ;
+   font-family: 'Inter', sans-serif;
+   font-weight: 400;
+   letter-spacing: -1px;
+    
+}
+
+
+.navbar_items {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav_items{
+    display: flex;
+    align-items: center;
+    flex-grow: 1;
+    margin-left: 20px;
+    margin: auto;
+    gap: 10px;
+    
+}
+
+
+.navbar_items div:last-child {
+    margin-left: auto;
+    margin: auto;
+}
+#nav_button{
+    background-color: black;
+    color:white;
+    border-radius: 20px;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 15px;
+    font-size: 14px;
+    font-family: "Uber Move", sans-serif;
+}
+
+#help{
+    background-color: black;
+    color:white;
+    border-radius: 20px;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 15px;
+    font-size: 14px;
+    font-family: "Uber Move", sans-serif;
+}
+
+
+#login{
+    background-color: black;
+    color:white;
+    border-radius: 20px;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 15px;
+    font-size: 14px;
+    font-family: "Uber Move", sans-serif;
+}
+
+#signup{
+    background-color: white;
+    color:black;
+    border-radius: 20px;
+    padding: 10px 20px;
+    border: none;
+    margin-top: 15px;
+    font-size: 14px;
+    font-family: "Uber Move", sans-serif;
+    
+}
+
+.logo:hover {
+    cursor: pointer;
+}
+
+
+#nav_button:hover {
+    background-color: rgb(91, 89, 89);
+    cursor: pointer;
+}
+
+
+#help:hover {
+    background-color: rgb(91, 89, 89);
+    cursor: pointer;
+}
+
+#login:hover {
+    background-color: rgb(91, 89, 89);
+    cursor: pointer;
+}
+
+#signup:hover {
+    background-color:rgb(228, 224, 224);
+    cursor:pointer;
+}
+/* headerrrrr endd */
+/* bar of ride and ride services */
+.ride_options {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 64px;
+
+}
+
+#ride_rideoption {
+    background-color: white;
+    color: black;
+    font-size: 24px;
+    font-family:"Uber Move", sans-serif;
+    padding: 10px 0px ;
+    border-radius: 100%;
+    border: none;
+}
+
+#ride_rideoption:hover{
+    cursor: pointer;
+    background-color: rgb(228, 224, 224);
+}
+
+#ride_more_ride_option {
+    padding: 15px 2px;
+    background-color: white;
+    color: grey;
+    border: none;
+    font-family: "Uber Move", sans-serif;
+    font-size: 15px;
+    margin-right: 20px;
+}
+
+#ride_more_ride_option:hover {
+    cursor: pointer;
+    color: black;
+}
+/* bar of ride and ride services END */
+/* container page */
+.container_page{
+    padding: 32px 64px;
+    background-color: white;
+}
+
+.booking_page{
+    background-color: white;
+    height:568.33px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.booking_img img{
+    border-radius: 16px;
+    height:568.33px;
+    width:568.33px;
+}
+/* container done */
+
+/* booking page offer part */
+.ride_offer h1{
+    height: 128px;
+    width: 437.6px;
+    color: black;
+    font-size: 50px;
+    font-family: "Uber Move", sans-serif;
+}
+.booking_form{
+    width: 437.59px;
+    height: 568.32px;
+    display: flex;
+    flex-direction: column;
+}
+
+.location_bar{
+    display: flex;
+    flex-direction:row ;
+    gap: 10px;
+    height: 24px;
+    width:437.6px;
+}
+
+.now_location{
+    font-weight: 600;
+}
+.change_city{
+    background-color: white;
+    border: none;
+    font-size: 15px;
+    margin-bottom: auto;
+}
+
+.change_city:hover{
+    cursor: pointer;
+    background-color: rgb(228, 224, 224);;
+}
+.ride_offer{
+    width: 437.6px;
+    height: 224px;
+    padding: 8px 0px;
+    margin-top: 20px;
+}
+
+.ride_dis{
+    display: flex;
+    margin-top: 15px;
+    gap: 10px;
+    padding: 8px 0px;
+}
+
+/* booking page offer part END*/
+
+/* booking page filling part */
+
+.info_fillup{
+    background-color:white;
+    height: 280px;
+    width: 437.6px;
+}
+
+.pickup_schedule_bar{
+    height: 48px;
+    width: 400px;
+}
+.pickup_now{
+    background-color: #f0f0f0;
+    border: none;
+    font-size: 16px;
+    border-radius: 30px;
+    padding: 14px 16px;
+    height: 48px;
+    width: 174.02px;
+    display: flex;
+    gap: 10px;
+
+}
+
+.pickup_bigdiv{
+    background-color: rgb(234, 234,234);
+    height: 50px;
+    width: 400px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.pickup_location input{
+    font-size: 18px;
+    background-color: rgb(234, 234,234);
+    border: none;
+}
+
+
+
+.drop_bigdiv{
+    background-color: rgb(234, 234,234);
+    height: 50px;
+    width: 400px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+
+.drop_location input{
+    font-size: 18px;
+    background-color: rgb(234, 234,234);
+    border: none;
+}
+
+
+.submit_seeprice{
+    height: 60px;
+    width: 437.6px;
+    display: flex;
+}
+
+.submit_seeprice a{
+    margin-top: 12px;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 10px;
+}
+
+/* card containerrrr */
+.card_container_big{
+    background-color: white;
+    height: 433.88px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 0px 64px;
+     
+}
+
+.card_container_big h2{
+    height: 44px;
+    font-size: 36px; 
+    font-family:"Uber Move", sans-serif ;
+    margin-bottom:29.88px ;
+}
+
+.card_container{
+    background-color: white;
+    height: 433.88px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+  
+}
+
+.cards{
+    background-color: rgb(225, 220, 220);
+    display: flex;
+    padding: 16px;
+    justify-content: space-between;
+    border-radius: 10px;
+
+}
+
+.card_info{
+    height: 100%;
+    width: 206.89px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: "Uber Move", sans-serif;
+}
+
+.card_title{
+    width: 211.98px;
+    height: 20px;
+    font-size: 16px;
+}
+.card_info p{
+    width: 211.98px;
+    height: 40px;
+    padding: 0px 8px 0px 0px;
+    margin: 8px 0px;
+    font-size: 12px;
+}
+.details{
+    width: 69.81px;
+    height: 36px;
+    padding: 10px 12px;
+    background-color: #FFFFFF;
+    border-radius: 50px;
+    font-size: 14px;
+}
+
+.details a{
+    color: black;
+    text-decoration: none;
+}
+
+.card_img {
+    width: 160px;
+    height: 128px;
+
+}
+
+
+.card_img img{
+    width: 100%;
+    height: 100%;
+}
+
+/* cards done */
+
+.uberone_container{
+    background-color: black;
+    padding: 64px;
+    color: white;
+    height: 494.89px;
+    margin-top: 30px;
+}
+
+.uberone_box{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.uberone_info{
+    background-color: black;
+    height: 196px;
+    width: 452.6px;
+    margin: auto 0 ;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.uberone_info h2{
+    color: #FFFFFF;
+    font-size: 36px;
+    width: 452.6px;
+    height: 48px;
+}
+
+.uberone_info p{
+    color: #FFFFFF;
+    font-size: 16px;
+    width: 452.6px;
+    height: 48px;
+}
+
+.tryit{
+    height: 60px;
+    width: 452.6px;
+    color: white;
+}
+
+.tryit a{
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+    background-color: #FFFFFF;
+    padding: 14px 25px;
+    border-radius: 10px;
+    margin-top: 12px;
+}
+
+.question_container{
+    padding: 64px;
+
+}
+
+.questions h2{
+    font-size: 36px;
+    height: 44px;
+    color: #333333;
+    width: 745px;
+}
+
+.fullquestion{
+    padding: 16px 20px;
+    font-size: 16px;
+    font-weight: 400px;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid #333333;
+}
+
+.fullquestion:hover{
+    cursor: pointer;
+}
+
+
+/* --------------------------container info */
+
+.container_information{
+    padding: 64px;
+}
+
+.information p{
+    font-size: 15px;
+    margin: 15px;
+}
+
+
+
+/* footer */
+
+.footer{
+    background-color: black;
+    padding: 0px 64px;
+}
+
+.footerheading{
+    background-color: black;
+    height: 112px;
+    display: flex;
+    padding-bottom: 20px;
+}
+
+.footerheading p{
+    color: white;
+    font-size: 24px;
+    margin-top: auto;
+}
+
+.footerhelp p{
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.footerhelp{
+    background-color:black;
+    height: 67.33px;
+    font-size: 24px;
+}
+
+.footerheading:hover{
+    cursor: pointer;
+}
+
+.footerhelp:hover{
+    cursor: pointer;
+}
+
+
+.footerboxes{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+   
+}
+
+.footer_column{
+    height: 296px;
+    width: 257.17px;
+    display: flex;
+    flex-direction: column;
+    
+}
+.footer_column li{
+   
+    height: 44px;
+
+}
+.footer_column ul{
+    list-style: none; 
+    padding: 0;      
+    margin: 0;   
+}    
+
+.footer_column li:hover{
+    cursor: pointer;
+    opacity: 60%;
+}
+
+
+.footer_column li a{
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.footerrcolntitle{
+    height: 44px;
+}
+.icons{
+    display: flex;
+   
+}
+.icons i{
+    color: white;
+    padding: 20px;
+    gap: 20px;
+}
+.icons i:hover{
+    color: white;
+    background-color: lightgray;
+    opacity: 60%;
+    gap: 20px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.lastline{
+    color: grey;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+}
+
+.lastlinefooteroption{
+    display: flex;
+    gap: 20px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* footer */
+
+footer{
+    background-color: black;
+}
+
+footer p{
+    color: white;
+    margin: 20px;
+}
+
+.footer_coln{
+    margin-top:40px;
+    margin-left: 20px;
+}
+
+
+.footer_coln a{
+    color: white;
+    padding-top:30px;
+}
+
+.icons{
+    color: white;
+    
+    margin-top: 30px;
+    display: flex;
+   
+    justify-content: centre;
+    width: 100px;
+
+
+}
